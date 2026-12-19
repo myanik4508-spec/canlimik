@@ -1,0 +1,1 @@
+# Küçültme kapalı; kural gerekmiyor.
